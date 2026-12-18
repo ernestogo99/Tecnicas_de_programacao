@@ -978,20 +978,6 @@ Total dos salários:
 | `findFirst()` | Terminal | Encontrar o primeiro elemento |
 | `findAny()` | Terminal | Encontrar algum elemento |
 
-## Exercícios para praticar
-
-1. Dada uma lista de números inteiros, retorne somente os números pares.
-2. Dada uma lista de nomes, converta todos para letras maiúsculas e ordene alfabeticamente.
-3. Dada uma lista de números, encontre o maior e o menor valor.
-4. Dada uma lista de funcionários, filtre os ativos e agrupe-os por departamento.
-5. Dada uma lista de produtos, calcule o valor total dos produtos em estoque utilizando `BigDecimal`.
-6. Dada uma lista de palavras, remova duplicatas e concatene os resultados utilizando `joining()`.
-7. Dada uma lista de listas de números, transforme-a em uma única lista utilizando `flatMap()`.
-8. Dada uma lista de usuários, verifique se todos possuem e-mail válido utilizando `allMatch()`.
-9. Dada uma lista de pedidos, agrupe-os por status utilizando `groupingBy()`.
-10. Compare o desempenho de uma Stream sequencial e uma Parallel Stream em um processamento de grande volume.
-
----
 
 ## Referências
 
